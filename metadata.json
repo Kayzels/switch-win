@@ -1,0 +1,20 @@
+{
+  "KPlugin": {
+    "Name": "Switch and Focus",
+    "Description": "Keep focus on window when moving it to another desktop",
+    "Icon": "preferences-desktop-virtual",
+    "Authors": [
+      {
+        "Email": "",
+        "Name": "Kyzan Hartwig"
+      }
+    ],
+    "Id": "switch-win",
+    "Version": "1.0",
+    "License": "MIT",
+    "Website": ""
+  },
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js",
+  "KPackageStructure": "KWin/Script"
+}
